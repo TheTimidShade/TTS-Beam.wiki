@@ -1,3 +1,2 @@
 - [Script version install instructions](https://github.com/TheTimidShade/Timid-Beam/wiki/Script-version-install-instructions)
-- [Available settings](https://github.com/TheTimidShade/Timid-Beam/wiki/Available-settings)
 - [Function documentation](https://github.com/TheTimidShade/Timid-Beam/wiki/Function-documentation)
