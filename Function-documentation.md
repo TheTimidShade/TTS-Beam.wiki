@@ -19,6 +19,8 @@ if (isServer) then {
 
 ### tts_beam_fnc_orbitalBombardment
 Calls down a barrage of beam strikes centred around the target position. Should only be executed on the server. To reduce performance issues the minimum delay between beam strikes is 0.1 seconds. Either way, anything less than a few seconds is likely to cause framerate issues/lag if lots of beam strikes are landing in the same area.
+
+To cancel an ongoing orbital bombardment, you can set the `tts_beam_stopOrbitalBombardment` variable to true. The script will exit and the variable will be reset back to false.
 ```
 Parameters:  
   0: ARRAY - Centre position of bombardment
@@ -38,3 +40,8 @@ Example:
 if (isServer) then {
     [getPos beamTarget, [1,0.6,0.2], [0.3,0.27,0.15], true, 200, 5, 1, false] spawn tts_beam_fnc_orbitalBombardment;
 };
+
+// to stop ongoing orbital bombardment
+tts_beam_stopOrbitalBombardment = true;
+publicVariable "tts_beam_stopOrbitalBombardment";
+```
