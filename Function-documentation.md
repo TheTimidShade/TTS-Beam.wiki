@@ -36,6 +36,7 @@ Parameters:
   7: NUMBER (OPTIONAL) - Number of laser strikes in the barrage. Default: 5
   8: NUMBER (OPTIONAL) - Delay in seconds between beam strikes. Default: 5s
   9: BOOL (OPTIONAL) - Rainbow mode, if enabled, the beam colour will change for each beam strike. Default: false
+
 Returns:  
   Nothing
 ```
