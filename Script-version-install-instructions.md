@@ -8,7 +8,7 @@ e.g.
 class CfgFunctions
 {
     #include "scripts\tts_cloak\cfgFunctions.hpp"
-}
+};
 ```
 and
 ```cpp
