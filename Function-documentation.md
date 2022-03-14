@@ -5,7 +5,10 @@ Parameters:
   0: OBJECT - Object to use as beam laser target. The beam is created above this object.
   1: ARRAY (OPTIONAL) - Colour of the beam in format [R,G,B]. Default: [1,0.6,0.2]
   2: ARRAY (OPTIONAL) - Colour of dust created on impact in format [R,G,B]. Default: [0.3,0.27,0.15]
-  3: BOOL (OPTIONAL) - If false, the beam will not destroy objects/kill units.
+  3: BOOL (OPTIONAL) - If false, the beam will not destroy objects/kill units. Default: true
+  4: NUMBER (OPTIONAL) - Lethal radius of the explosion in metres. Default: 200
+  5: NUMBER (OPTIONAL) - Damage radius of the explosion in metres. Default: 400
+
 Returns:  
   Nothing
 ```
@@ -13,7 +16,7 @@ Example:
 ```sqf
 // trigger example
 if (isServer) then {
-    [_beamTarget, [1,0.6,0.2], [0.3,0.27,0.15], true] remoteExec ["tts_beam_fnc_beam", 0, false];
+    [_beamTarget, [1,0.6,0.2], [0.3,0.27,0.15], true, 200, 400] remoteExec ["tts_beam_fnc_beam", 0, false];
 };
 ```
 
@@ -27,10 +30,12 @@ Parameters:
   1: ARRAY (OPTIONAL) - Colour of the beam in format [R,G,B]. Default: [1,0.6,0.2]
   2: ARRAY (OPTIONAL) - Colour of dust created on impact in format [R,G,B]. Default: [0.3,0.27,0.15]
   3: BOOL (OPTIONAL) - If false, the beam will not destroy objects/kill units.
-  4: NUMBER (OPTIONAL) - Maximum distance in metres an orbital strike can land from the target position. Default: 200m
-  5: NUMBER (OPTIONAL) - Number of laser strikes in the barrage. Default: 5
-  6: NUMBER (OPTIONAL) - Delay in seconds between beam strikes. Default: 5s
-  7: BOOL (OPTIONAL) - Rainbow mode, if enabled, the beam colour will change for each beam strike. Default: false
+  4: NUMBER (OPTIONAL) - Lethal radius of the explosion in metres. Default: 200
+  5: NUMBER (OPTIONAL) - Damage radius of the explosion in metres. Default: 400
+  6: NUMBER (OPTIONAL) - Maximum distance in metres an orbital strike can land from the target position. Default: 200m
+  7: NUMBER (OPTIONAL) - Number of laser strikes in the barrage. Default: 5
+  8: NUMBER (OPTIONAL) - Delay in seconds between beam strikes. Default: 5s
+  9: BOOL (OPTIONAL) - Rainbow mode, if enabled, the beam colour will change for each beam strike. Default: false
 Returns:  
   Nothing
 ```
@@ -38,7 +43,7 @@ Example:
 ```sqf
 // trigger example
 if (isServer) then {
-    [getPos beamTarget, [1,0.6,0.2], [0.3,0.27,0.15], true, 200, 5, 1, false] spawn tts_beam_fnc_orbitalBombardment;
+    [getPos beamTarget, [1,0.6,0.2], [0.3,0.27,0.15], true, 200, 400, 200, 5, 1, false] spawn tts_beam_fnc_orbitalBombardment;
 };
 
 // to stop ongoing orbital bombardment
