@@ -16,7 +16,7 @@ and
 class CfgFunctions
 {
     #include "scripts\tts_beam\cfgFunctions.hpp"
-}
+};
 ```
 should become
 ```cpp
@@ -25,7 +25,7 @@ class CfgFunctions
 {
     #include "scripts\tts_cloak\cfgFunctions.hpp"
     #include "scripts\tts_beam\cfgFunctions.hpp"
-}
+};
 ```
 5. If you do not already have a `stringtable.xml` file in your mission, copy it into your mission folder. If you already have one, copy everything EXCEPT THE FIRST LINE from my `stringtable.xml` into yours.
 6. Done! You can now trigger a beam strike using
